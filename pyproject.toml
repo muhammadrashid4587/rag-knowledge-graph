@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rag-knowledge-graph"
+version = "0.1.0"
+description = "RAG 2.0 with Knowledge Graphs, hybrid search, and multi-hop reasoning"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.40.0",
+    "openai>=1.50.0",
+    "chromadb>=0.5.0",
+    "neo4j>=5.25.0",
+    "sentence-transformers>=3.3.0",
+    "networkx>=3.4",
+    "pydantic>=2.9.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3", "pytest-asyncio>=0.24", "ruff>=0.7.0"]
